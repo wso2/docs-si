@@ -123,7 +123,7 @@
 <tr class="odd">
 <td>HTTP Status Code</td>
 <td><p>200 or 404</p>
-<p>For descriptions of the HTTP status codes, see <a href="_HTTP_Status_Codes_">HTTP Status Codes</a> .</p></td>
+<p>For descriptions of the HTTP status codes, see <a href="../hTTP-Status-Codes/">HTTP Status Codes</a> .</p></td>
 </tr>
 </tbody>
 </table>
@@ -167,7 +167,7 @@
 <tr class="odd">
 <td>HTTP Status Code</td>
 <td><p>200 or 404</p>
-<p>For descriptions of the HTTP status codes, see <a href="_HTTP_Status_Codes_">HTTP Status Codes</a> .</p></td>
+<p>For descriptions of the HTTP status codes, see <a href="../hTTP-Status-Codes/">HTTP Status Codes</a> .</p></td>
 </tr>
 </tbody>
 </table>
@@ -219,7 +219,7 @@
 <tr class="odd">
 <td>HTTP Status Code</td>
 <td><p>200 or 404</p>
-<p>For descriptions of the HTTP status codes, see <a href="_HTTP_Status_Codes_">HTTP Status Codes</a> .</p></td>
+<p>For descriptions of the HTTP status codes, see <a href="../hTTP-Status-Codes/">HTTP Status Codes</a> .</p></td>
 </tr>
 </tbody>
 </table>

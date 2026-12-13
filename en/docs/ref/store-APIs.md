@@ -8,7 +8,7 @@
 <tbody>
 <tr class="odd">
 <th>Description</th>
-<td>Queries records in the Siddhi store. For more information, see [Integrating Stores - Managing Stored Data via REST API](../Guides/storage-Integration.md#performing-crud-operations-via-rest-api).</td>
+<td>Queries records in the Siddhi store. For more information, see <a href="../tutorials/manage-stored-data-via-rest-api/#managing-siddhi-store-data">Integrating Stores - Managing Stored Data via REST API</a>.</td>
 </tr>
 <tr class="even">
 <th>API Context</th>
