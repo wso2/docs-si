@@ -93,7 +93,7 @@ in the following ways:
     ```
 
     For more information about definig datasources, see [Configuring
-    Datasources](_Configuring_Datasources_) .
+    Datasources](configuring-data-sources.md) .
 
 The following database types are currently supported for WSO2 SP.
 
@@ -237,7 +237,7 @@ In addition, the following annotations are used in the HBase definition.
     such as searching, updating, deleting and joining. For more
     information about table operations, see [Managing Stored Data via
     Streams](_Managing_Stored_Data_via_Streams_) and [Managing Stored
-    Data via REST APIs](_Managing_Stored_Data_via_REST_APIs_) .
+    Data via REST APIs](../tutorials/manage-stored-data-via-rest-api.md) .
 -   `                     @index                   ` : This specifies
     the fields that must be indexed at the database level. You can
     specify multiple values as a comma separated list.

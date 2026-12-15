@@ -11,7 +11,7 @@ The data handled by WSO2 Stream Processor are stored in the following two types 
     in an external database. For a list of database types supported and
     instructions to define table for different database types, see
     [Defining Tables for External Data
-    Stores](_Defining_Tables_for_Physical_Stores_) .
+    Stores](defining-Tables-for-Physical-Stores.md) .
 
       
 

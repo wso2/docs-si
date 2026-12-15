@@ -8,6 +8,6 @@ complete set of REST APIs which available in WSO2 SP, please find it
 in the below pages.
 
 -   [Worker Runtime - REST APIs Permission
-    Model](_Worker_Runtime_-_REST_APIs_Permission_Model_)
+    Model](worker-Runtime---REST-APIs-Permission-Model.md)
 -   [Manager Runtime - REST APIs Permission
     Model](_Manager_Runtime_-_REST_APIs_Permission_Model_)

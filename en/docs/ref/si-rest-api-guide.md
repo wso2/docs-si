@@ -6,5 +6,5 @@
 The following topics cover information relating to the public APIs
 exposed from WSO2 Stream Processor.
 
--   [Public APIs](_Public_APIs_)
--   [HTTP Status Codes](_HTTP_Status_Codes_)
+-   [Public APIs](public-APIs.md)
+-   [HTTP Status Codes](hTTP-Status-Codes.md)
